@@ -94,7 +94,7 @@ Once the new backend is complete, the frontend will switch to the new API seamle
 
 ### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/yousseffe/heals-meals.git
+git clone https://github.com/Mariam-Amro-2005/HealMeals-Frontend-Latest.git
 cd healmeals
 npm install
 npm run dev
@@ -113,6 +113,7 @@ npm run dev
 ## 👩‍💻 Team
 
 Developed by our team:
+
 Roles:
 
 Frontend Development — [Mariam Amro and Youssef Nabeh]
